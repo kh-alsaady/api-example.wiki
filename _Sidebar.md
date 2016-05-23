@@ -1,7 +1,3 @@
 **API Documentation**
-
-* [Home](https://github.com/kh-alsaady/api-example/wiki/_new)
-* [URL TEXT](https://github.com/kh-alsaady/api-example/wiki/_new)
-* [URL TEXT](https://github.com/kh-alsaady/api-example/wiki/_new)
-* [URL TEXT](https://github.com/kh-alsaady/api-example/wiki/_new)
-* [URL TEXT](https://github.com/kh-alsaady/api-example/wiki/_new)
+[TEXT](https://github.com/kh-alsaady/api-example/wiki/_Sidebar/_edit)
+[TEXT]([[https://github.com/kh-alsaady/api-example/wiki/_Sidebar/_edit]])
