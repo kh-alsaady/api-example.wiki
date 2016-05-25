@@ -13,7 +13,7 @@
 - <https://github.com/kh-alsaady/api-example/wiki/Home/_edit>
 
 | Name          | Description         | Required/Optional  |
-| ------------- |:-------------------:|:------------------:|
+| ------------- |:-------------------:| ------------------ |
 | login         | work_email or emp_id|  Required          |
 | password      | user's password     |   Required         |
 
